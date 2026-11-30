@@ -18,8 +18,28 @@
     {
       "rival": "Real Madrid",
       "fecha": "2026-11-28",
+      "resultado": "Alavés 2-1 Real Madrid",
+      "pronosticos": [
+        {
+          "jugador": "hrk",
+          "texto": "Alavés 0-4 Real Madrid"
+        },
+        {
+          "jugador": "dug",
+          "texto": "Alavés 2-7 Real Madrid"
+        }
+      ]
+    },
+    {
+      "rival": "Gimnástica de Torrelavega",
+      "fecha": "2026-12-01",
       "resultado": "",
-      "pronosticos": []
+      "pronosticos": [
+        {
+          "jugador": "dug",
+          "texto": "Alavés 4-0 Gimnástica de Torrelavega"
+        }
+      ]
     }
   ],
   "ranking": [
