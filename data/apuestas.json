@@ -1,59 +1,59 @@
 {
-  "fecha": "2026-11-28T21:00:00+01:00",
+  "fecha": "2026-12-04T21:00:00+01:00",
   "fichas_iniciales": 100,
-  "jornada": "Alavés–Real Madrid, 28 de noviembre de 2026",
+  "jornada": "Alavés-Espanyol, 4 de diciembre de 2026",
   "mercados": [
     {
-      "cuota": 5.5,
+      "cuota": 2.1,
       "grupo": "1x2",
       "id": "1",
-      "prob": 0.18,
+      "prob": 0.45,
       "texto": "Gana el Alavés"
     },
     {
-      "cuota": 3.8,
+      "cuota": 3.2,
       "grupo": "1x2",
       "id": "x",
-      "prob": 0.25,
+      "prob": 0.3,
       "texto": "Empate"
     },
     {
-      "cuota": 1.72,
+      "cuota": 4.2,
       "grupo": "1x2",
       "id": "2",
-      "prob": 0.57,
-      "texto": "Gana el Real Madrid"
+      "prob": 0.25,
+      "texto": "Gana el Espanyol"
     },
     {
-      "cuota": 25,
-      "id": "Celedon",
-      "prob": 0.04,
-      "texto": "Celedón se queda colgado en el cable del estadio"
+      "cuota": 18,
+      "id": "gol-minuto-1",
+      "prob": 0.05,
+      "texto": "El Alavés marca antes del minuto 2"
     },
     {
-      "cuota": 1.5,
-      "id": "Koi-apuesta",
-      "prob": 0.67,
-      "texto": "Koi manda su pronóstico antes del pitido inicial"
+      "cuota": 6,
+      "id": "koi-aparece",
+      "prob": 0.2,
+      "texto": "Koi llega a tiempo para el saque inicial"
     },
     {
-      "cuota": 2.2,
-      "id": "pica",
-      "prob": 0.45,
-      "texto": "Alguien pide pica en el pote previo"
+      "cuota": 40,
+      "id": "celedon",
+      "prob": 0.01,
+      "texto": "Celedón hace aparición sorpresa en Mendizorroza"
     },
     {
-      "cuota": 2.5,
-      "id": "paraguas",
-      "prob": 0.38,
-      "texto": "Llueve durante el partido en Mendizorroza"
+      "cuota": 8,
+      "id": "toko",
+      "prob": 0.12,
+      "texto": "DUG encuentra otro Toko antes del descanso"
     },
     {
-      "cuota": 1.1,
-      "id": "Tejedor",
-      "prob": 0.9,
-      "texto": "Tejedor aparece para repartir una patada en el videojuego"
+      "cuota": 3,
+      "id": "hrk-reclama",
+      "prob": 0.4,
+      "texto": "El HRK reclama al árbitro antes del minuto 10"
     }
   ],
-  "partido": "Deportivo Alavés vs Real Madrid"
+  "partido": "Deportivo Alavés vs RCD Espanyol"
 }

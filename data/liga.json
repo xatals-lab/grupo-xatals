@@ -33,11 +33,30 @@
     {
       "rival": "Gimnástica de Torrelavega",
       "fecha": "2026-12-01",
-      "resultado": "",
+      "resultado": "Alavés 2-0 Gimnástica de Torrelavega",
       "pronosticos": [
         {
           "jugador": "dug",
           "texto": "Alavés 4-0 Gimnástica de Torrelavega"
+        }
+      ]
+    },
+    {
+      "rival": "RCD Espanyol de Barcelona",
+      "fecha": "2026-12-04",
+      "resultado": "",
+      "pronosticos": [
+        {
+          "jugador": "hrk",
+          "texto": "Alavés 4-0 RCD Espanyol de Barcelona"
+        },
+        {
+          "jugador": "dug",
+          "texto": "Alavés 5-1 RCD Espanyol de Barcelona"
+        },
+        {
+          "jugador": "koi",
+          "texto": "Alavés 1-1 RCD Espanyol de Barcelona"
         }
       ]
     }
@@ -45,7 +64,7 @@
   "ranking": [
     {
       "jugador": "dug",
-      "puntos": 1,
+      "puntos": 2,
       "exactos": 0
     },
     {
@@ -60,8 +79,8 @@
     }
   ],
   "comentarios": {
-    "dug": "DUG y el HRK sacaron un punto cada uno ante el Deportivo, acertando el ganador sin clavar el marcador: como quien aparca de oído y deja el coche atravesado.",
-    "hrk": "El HRK acertó que ganaba el Alavés, pero el 3-1 exacto se le escapó; en Irabi ajusta rodamientos mejor que resultados.",
-    "koi": "Koi no dejó pronóstico contra el Deportivo y se quedó a cero: para el Madrid tiene que mandar marcador, no una postal de Varanasi."
+    "dug": "DUG pronostica un 5-1 al Espanyol: cinco goles en casa, porque el optimismo le sale más barato que el abono.",
+    "hrk": "El HRK firma un 4-0; si el Espanyol marca, exigirá hablar con el encargado del césped.",
+    "koi": "Koi sale de servicios mínimos con un 1-1; hasta en la porra ficha media jornada."
   }
 }

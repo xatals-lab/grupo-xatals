@@ -986,6 +986,68 @@
       "titulo": "Tejedor: memoriza antes de que te zurre",
       "vds": true,
       "semana": "2026-W50",
+      "nuevo": false
+    },
+    {
+      "buenos": [
+        {
+          "e": "🤬"
+        }
+      ],
+      "dificultad": 2,
+      "duracion": 30,
+      "emoji": "🗯️",
+      "id": "insultometro-hrk",
+      "intro": "Toca los bocadillos de insulto antes de que se escapen y evita las hojas de reclamación. Aguanta treinta segundos sin que el HRK te abra una investigación.",
+      "malos": [
+        {
+          "e": "📋"
+        }
+      ],
+      "msg_ko": [
+        "El HRK te ha pillado: ahora hay acta, testigos y desayuno.",
+        "Has tocado una reclamación. Enhorabuena, funcionario del recreo.",
+        "Servicios mínimos incluso para insultar; Koi estaría orgulloso."
+      ],
+      "msg_ok": [
+        "¡Ederra! Has insultado con más puntería que el HRK reclamando.",
+        "Te has llevado el título de auditor del patio, qué vida.",
+        "¡Bien! La hoja de reclamación se ha quedado sin víctima."
+      ],
+      "plantilla": "pulsa",
+      "resumen": "Pulsa insultos de patio y esquiva las reclamaciones del HRK.",
+      "titulo": "Insultómetro del HRK",
+      "nuevo": false
+    },
+    {
+      "buenos": [
+        {
+          "e": "🧲"
+        },
+        {
+          "e": "🗺️"
+        }
+      ],
+      "dificultad": 3,
+      "emoji": "⏱️",
+      "id": "trokoiz-llega-al-toko",
+      "intro": "Para el cronómetro cuando la aguja entre en la zona verde y ayuda a Trokoiz a llegar al Toko Bar antes de que cierre. Si te pasas, acabarás explicando la genealogía al camarero.",
+      "msg_ko": [
+        "Te has pasado de frenada; ni el árbol genealógico te reconoce.",
+        "Llegaste tarde: Koi había pedido servicios mínimos para el bar.",
+        "Has parado fuera de la zona. La Pinto te ha puesto falta."
+      ],
+      "msg_ok": [
+        "¡Ederra! Llegaste al Toko antes de que DUG encontrara otro parecido.",
+        "Parada perfecta; hasta el HRK ha guardado la reclamación.",
+        "Has clavado el tiempo. Trokoiz ya pide una placa en la barra."
+      ],
+      "plantilla": "timing",
+      "resumen": "Detén la aguja en la zona verde para que Trokoiz llegue al Toko Bar antes del cierre.",
+      "titulo": "Trokoiz y el último pote",
+      "zona": 38,
+      "vds": true,
+      "semana": "2026-W51",
       "nuevo": true
     }
   ]

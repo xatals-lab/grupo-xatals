@@ -218,5 +218,25 @@
       "hrk",
       "tejedor"
     ]
+  },
+  {
+    "autor": "dug",
+    "frase": "Trokoiz tiene evidencia histórica; el Toko Bar, probablemente la barra.",
+    "opciones": [
+      "dug",
+      "hrk",
+      "koi",
+      "tejedor"
+    ]
+  },
+  {
+    "autor": "hrk",
+    "frase": "La porra del HRK: cuatro goles y ninguna opción de reclamar al césped.",
+    "opciones": [
+      "dug",
+      "hrk",
+      "koi",
+      "buxai"
+    ]
   }
 ]
