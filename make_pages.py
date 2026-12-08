@@ -11,6 +11,7 @@ def card(href, em, title, text, nuevo=False):
     return f'<a class="card rev" href="{href}">{n}<span class="em">{em}</span><h3>{title}</h3><p>{text}</p></a>'
 
 GAMES = [
+    ("phediox.html", "🤘", "Pon nervioso a PheDiox", "3D heavy metal: provoca al anarcocapitalista hasta que explote. Con bomba atómica en Gasteiz.", True),
     ("recreo.html", "🥊", "Buxai en el recreo", "3D: esquiva, contraataca y no bajes la guardia: cuando le ganas, te la devuelve.", True),
     ("futbol.html", "⚽", "Tejedor al fútbol", "3D: penaltis en el patio de cemento. Cuando le ganas, te patea.", True),
     ("examen.html", "🧪", "Copiar al Bacterio", "3D: copia a Koi mientras el Bacterio no mira.", True),
@@ -62,6 +63,24 @@ PAGES = {
 <div class="arena" id="arena3d"><div class="hud"><span id="marc">TÚ 0 - 0 TEJEDOR</span><span id="ronda">Ronda 1/5</span></div>
 <div id="lienzo3d" class="lienzo3d"><div class="ctl3d"><button class="rosa" id="tirar" style="display:none">⚽ TIRAR</button><span id="botonesP" style="display:none"><button class="sec" id="b0">⬅</button><button class="sec" id="b1">⬆</button><button class="sec" id="b2">➡</button></span></div></div><div class="msg" id="msg">Cargando el patio…</div><p id="modo" style="text-align:center;margin:.2rem"></p></div>
 <p><button class="cian" id="start">▶ EMPEZAR</button></p><div id="rec"></div>""", '<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script><script type="module" src="js/futbol3d.js"></script>'),
+"phediox": ("Pon nervioso a PheDiox", """<style>
+#lienzo3d{position:relative}#capa{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+.provoca{position:absolute;pointer-events:auto;max-width:46%;font:700 .82rem Sora,sans-serif;padding:.5rem .7rem;border-radius:14px;border:2px solid #ff2e93;background:#12030bdd;color:#fff;box-shadow:0 0 14px #ff2e9399;animation:pop .25s ease-out,deriva 3.2s linear forwards;backdrop-filter:blur(6px)}
+.provoca.pelota{border-color:#7CFF6B;box-shadow:0 0 14px #7CFF6B88;background:#031207dd}
+@keyframes pop{from{transform:scale(.3)}}@keyframes deriva{to{translate:var(--dx) -26px;opacity:.55}}
+.bocata{position:absolute;display:none;max-width:62%;background:#fff;color:#111;font:700 .8rem Sora,sans-serif;padding:.45rem .65rem;border-radius:14px;box-shadow:0 4px 14px #0008;z-index:6}
+.bocata.grito{background:#ff1a1a;color:#ffe500;font-family:Bangers,Impact,sans-serif;font-size:1.25rem;letter-spacing:1px;animation:tiembla .1s infinite}
+@keyframes tiembla{50%{transform:translate(2px,-1px) rotate(-1deg)}}
+.flotante{position:absolute;font:1.5rem Bangers,Impact,sans-serif;text-shadow:0 2px 6px #000;animation:sube .9s ease-out forwards;z-index:7}@keyframes sube{to{transform:translateY(-60px);opacity:0}}
+#echar{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);display:none;z-index:8;pointer-events:auto;font-size:1rem;animation:tiembla .2s infinite}
+#mapa{position:absolute;inset:0;width:100%;height:100%;display:none;z-index:9}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:10;transition:opacity .9s}.flash.on{opacity:1;transition:none}
+#arena3d.rabia{box-shadow:0 0 30px #ff1a1a,inset 0 0 0 2px #ff1a1a}.barN{width:130px}.barN i{background:linear-gradient(90deg,#ffe500,#ff2e93,#ff1a1a)}
+</style><h1>🤘 Pon nervioso a PheDiox</h1>
+<p>PheDiox, afiliado de Ciudadanos, anarcocapitalista de toda la vida y ahora con escuadra y compás, da la chapa en el patio de Santa María. <b>Toca las provocaciones rosas</b> antes de que desaparezcan (seguidas hacen combo); las <b>verdes</b> le hacen la pelota y le calman. Si aparecen Iñaki Aramburu o su ama a calmarle, <b>échalos a toques</b>. Al 100%... ☢️</p>
+<div class="arena" id="arena3d"><div class="hud"><span>NERVIOS <div class="bar mal barN"><i id="nerv"></i></div> <b id="nervTxt">0%</b></span><span id="tiempo">75s</span><span id="pts">0 PTS</span></div>
+<div id="lienzo3d" class="lienzo3d"><div id="capa"></div><button class="cian" id="echar"></button><canvas id="mapa"></canvas><div id="flash" class="flash"></div></div><div class="msg" id="msg">Cargando el patio…</div></div>
+<p><button class="rosa" id="start">▶ EMPEZAR</button></p><div id="rec"></div>""", '<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script><script type="module" src="js/phediox3d.js"></script>'),
 "examen": ("Copiar al Bacterio", """<h1>🧪 Copiar al Bacterio</h1>
 <p>Estás en tu pupitre de Santa María. Mantén <b>COPIAR</b> (o la tecla Espacio) para mirar el examen de Koi. Cuando el Bacterio se gira, <b>suelta</b>. Si te pilla: «vaya examen, señor <span class="sr">Urrutia</span>».</p>
 <div class="arena"><div class="hud"><span>COPIADO <div class="bar" style="width:150px"><i id="cop"></i></div></span><span id="tiempo">60s</span><span>SOSPECHA <div class="bar mal" style="width:130px"><i id="sos"></i></div></span></div>
