@@ -73,10 +73,17 @@ PAGES = {
 @keyframes tiembla{50%{transform:translate(2px,-1px) rotate(-1deg)}}
 .flotante{position:absolute;font:1.5rem Bangers,Impact,sans-serif;text-shadow:0 2px 6px #000;animation:sube .9s ease-out forwards;z-index:7}@keyframes sube{to{transform:translateY(-60px);opacity:0}}
 #echar{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);display:none;z-index:8;pointer-events:auto;font-size:1rem;animation:tiembla .2s infinite}
+.dios{position:absolute;left:50%;top:30%;transform:translateX(-50%);white-space:nowrap;font-family:Bangers,Impact,sans-serif;color:#ffe500;-webkit-text-stroke:2px #000;text-shadow:0 0 18px #ff1a1a,4px 4px 0 #ff2e93;z-index:8;pointer-events:none;animation:diosin 1.6s ease-out forwards}
+.dios.uno{font-size:3.2rem}.dios.dos{font-size:2.6rem;animation:diosin 1.6s ease-out forwards,tiembla .08s infinite}
+.dios.gigante{left:0;top:22%;transform:none;font-size:9rem;z-index:11;animation:diosgo 5.2s linear forwards}
+@keyframes diosin{0%{transform:translateX(-50%) scale(.2) rotate(-8deg);opacity:0}15%{transform:translateX(-50%) scale(1.25) rotate(3deg);opacity:1}80%{opacity:1}100%{transform:translateX(-50%) scale(1) translateY(-30px);opacity:0}}
+@keyframes diosgo{from{translate:100vw 0}to{translate:-100% 0}}
 #mapa{position:absolute;inset:0;width:100%;height:100%;display:none;z-index:9}
 .flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:10;transition:opacity .9s}.flash.on{opacity:1;transition:none}
 #arena3d.rabia{box-shadow:0 0 30px #ff1a1a,inset 0 0 0 2px #ff1a1a}.barN{width:130px}.barN i{background:linear-gradient(90deg,#ffe500,#ff2e93,#ff1a1a)}
+.trailer{text-align:center;margin:.5rem 0 1rem}.trailer video{max-height:70vh;max-width:100%;border-radius:16px;border:2px solid #ff2e93;box-shadow:0 0 24px #ff2e9366;background:#000}
 </style><h1>🤘 Pon nervioso a PheDiox</h1>
+<div class="trailer"><h2>🎬 Tráiler del juego</h2><video controls playsinline preload="metadata" poster="video/phediox-trailer.jpg" src="video/phediox-trailer.mp4"></video></div>
 <p>PheDiox, afiliado de Ciudadanos, anarcocapitalista de toda la vida y ahora con escuadra y compás, da la chapa en el patio de Santa María. <b>Toca las provocaciones rosas</b> antes de que desaparezcan (seguidas hacen combo); las <b>verdes</b> le hacen la pelota y le calman. Si aparecen Iñaki Aramburu o su ama a calmarle, <b>échalos a toques</b>. Al 100%... ☢️</p>
 <div class="arena" id="arena3d"><div class="hud"><span>NERVIOS <div class="bar mal barN"><i id="nerv"></i></div> <b id="nervTxt">0%</b></span><span id="tiempo">75s</span><span id="pts">0 PTS</span></div>
 <div id="lienzo3d" class="lienzo3d"><div id="capa"></div><button class="cian" id="echar"></button><canvas id="mapa"></canvas><div id="flash" class="flash"></div></div><div class="msg" id="msg">Cargando el patio…</div></div>

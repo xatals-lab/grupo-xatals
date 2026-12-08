@@ -110,7 +110,14 @@ function boom() { if (!AC) return; const n = AC.sampleRate * 3, b = AC.createBuf
 /* ---------- state + UI ---------- */
 const ST = { fase: "", nerv: 0, t: DUR, pts: 0, combo: 1, ultHit: 0, calmador: null, spawn: 0, hablaT: 0, shake: 0, aciertos: 0 };
 const capa = $("capa");
-function barra() { $("nerv").style.width = ST.nerv + "%"; $("nervTxt").textContent = Math.round(ST.nerv) + "%"; $("pts").textContent = ST.pts + " PTS"; $("tiempo").textContent = Math.ceil(ST.t) + "s"; $("arena3d").classList.toggle("rabia", ST.nerv > 70); }
+const DIOS_LARGO = "DDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIIIIIIIOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOSSSSSSSSSSSSSSSSS";
+function dios(txt, clase) { const d = document.createElement("div"); d.className = "dios " + clase; d.textContent = txt; capa.appendChild(d); setTimeout(() => d.remove(), clase === "gigante" ? 5200 : 1600); zas(90, .5, "sawtooth", .35); }
+function umbrales() { // shouts at 1/3 and 2/3 of nerves (re-armed if he calms down)
+  if (ST.nerv < 25) ST.umbral = 0; else if (ST.nerv < 58 && ST.umbral > 1) ST.umbral = 1;
+  if (ST.nerv >= 100 / 3 && ST.umbral < 1) { ST.umbral = 1; dios("DIOOOOS", "uno"); bocadillo("DIOOOOS", fed, true); }
+  if (ST.nerv >= 200 / 3 && ST.umbral < 2) { ST.umbral = 2; dios("DDDDIIIIOOOOOOOOOOOSSS", "dos"); bocadillo("DDDDIIIIOOOOOOOOOOOSSS", fed, true); }
+}
+function barra() { umbrales(); $("nerv").style.width = ST.nerv + "%"; $("nervTxt").textContent = Math.round(ST.nerv) + "%"; $("pts").textContent = ST.pts + " PTS"; $("tiempo").textContent = Math.ceil(ST.t) + "s"; $("arena3d").classList.toggle("rabia", ST.nerv > 70); }
 function burbuja() {
   const buena = Math.random() < .8, b = document.createElement("button"); b.className = "provoca " + (buena ? "" : "pelota");
   b.textContent = buena ? pick(PROVOCA) : pick(PELOTA);
@@ -142,7 +149,7 @@ function colocaBocatas() {
 // calmers: Iñaki or the mum walk in, calm him; tap the shoo button 3 times to kick them out
 function llegaCalmador() {
   const quien = Math.random() < .55 ? "inaki" : "ama", h = quien === "inaki" ? inaki : ama, lado = Math.random() < .5 ? -1 : 1;
-  h.g.visible = true; h.g.position.set(lado * 9, 0, 1.2); h.g.rotation.y = -lado * Math.PI / 2; ST.calmador = { quien, h, lado, x: lado * 1.25, vida: 7, echar: 3, llegado: false };
+  h.g.visible = true; h.g.position.set(lado * 9, 0, 1.5); h.g.rotation.y = -lado * Math.PI / 2; ST.calmador = { quien, h, lado, x: lado * .8, vida: 7, echar: 3, llegado: false };
   const b = $("echar"); b.style.display = "block"; b.textContent = `👋 ¡ECHA ${quien === "inaki" ? "A IÑAKI" : "A LA AMA"}! (3)`;
   msg(quien === "inaki" ? "⚠️ ¡Viene Iñaki Aramburu a calmarle! Échale a toques." : "⚠️ ¡Viene la ama de PheDiox con la tila! ¡Échala!"); zas(600, .3, "triangle");
 }
@@ -153,7 +160,7 @@ $("echar").onpointerdown = e => { e.preventDefault(); const c = ST.calmador; if 
 /* ---------- ending: explosion, zoom out, nuke over Vitoria-Gasteiz ---------- */
 async function estalla() {
   if (ST.fase !== "juego") return; ST.fase = "boom"; capa.querySelectorAll(".provoca").forEach(b => b.remove()); $("echar").style.display = "none";
-  bocadillo("¡¡¡LIBERTAAAAAAAD!!!", fed, true); ST.shake = 2; zas(80, 1.2, "sawtooth", .4);
+  bocadillo("¡¡¡LIBERTAAAAAAAD!!!", fed, true); dios(DIOS_LARGO, "gigante"); ST.shake = 2; zas(80, 1.2, "sawtooth", .4);
   await espera(900); musica(false); boom(); explotar(); $("flash").className = "flash on"; setTimeout(() => $("flash").className = "flash", 120);
   const bonus = 1000 + Math.round(ST.t) * 25; ST.pts += bonus; barra();
   await espera(1600);
@@ -212,12 +219,12 @@ function terminar(exploto, bonus) {
 
 /* ---------- loop ---------- */
 function reinicia() {
-  ST.nerv = 0; ST.t = DUR; ST.pts = 0; ST.combo = 1; ST.calmador = null; ST.spawn = 0; ST.hablaT = 1.5; ST.aciertos = 0; ST.proxCalma = 8 + Math.random() * 4;
+  ST.nerv = 0; ST.t = DUR; ST.pts = 0; ST.combo = 1; ST.calmador = null; ST.spawn = 0; ST.hablaT = 1.5; ST.aciertos = 0; ST.umbral = 0; ST.proxCalma = 8 + Math.random() * 4;
   for (const t of trozos) escena.remove(t.m); if (trozos.bola) { escena.remove(trozos.bola); escena.remove(trozos.luz); } trozos.length = 0; trozos.bola = null;
-  fed.g.visible = true; for (const h of [inaki, ama]) h.g.visible = false; $("mapa").style.display = "none"; capa.querySelectorAll(".provoca,.flotante").forEach(b => b.remove());
+  fed.g.visible = true; for (const h of [inaki, ama]) h.g.visible = false; $("mapa").style.display = "none"; capa.querySelectorAll(".provoca,.flotante,.dios").forEach(b => b.remove());
   vista(); barra();
 }
-function vista() { cam.position.set(0, 1.75, 4.6); cam.lookAt(0, 1.25, 0); }
+function vista() { cam.position.set(1.3, 1.8, 4.5); cam.lookAt(-.1, 1.3, 0); }
 $("start").onclick = () => { audioInit(); if (AC && AC.state === "suspended") AC.resume(); reinicia(); $("rec").innerHTML = ""; $("start").disabled = true; document.body.classList.add("jugando");
   ST.fase = "juego"; musica(true); msg("🤘 ¡Toca las provocaciones! Evita las verdes (le haces la pelota)."); bocadillo("Buenos días, plebe. Hoy os hablaré de la Escuela Austriaca.", fed); };
 
@@ -263,4 +270,4 @@ const reloj = new THREE.Clock(); let tPrev = 0;
   renderer.render(escena, cam); colocaBocatas();
 })();
 reinicia(); msg("Pulsa EMPEZAR. PheDiox está en el patio explicando el anarcocapitalismo a quien no se lo ha pedido.");
-window.__xatals = { ST, estalla, llegaCalmador };
+window.__xatals = { ST, estalla, llegaCalmador, burbuja, RIFF, fed };

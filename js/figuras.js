@@ -10,7 +10,7 @@ export function etiqueta(texto, color = "#ffe500") {      // FIFA-like name plat
   x.fillStyle = "#0a0a10dd"; x.beginPath(); x.roundRect(256 - w / 2, 8, w, 66, 18); x.fill(); x.strokeStyle = color; x.lineWidth = 4; x.stroke();
   x.fillStyle = "#fff"; x.textAlign = "center"; x.fillText(texto, 256, 56);
   x.fillStyle = color; x.beginPath(); x.moveTo(236, 84); x.lineTo(276, 84); x.lineTo(256, 118); x.fill();
-  const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthTest: false })); s.scale.set(2, .5, 1); s.renderOrder = 20; return s;
+  const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthTest: false, depthWrite: false })); s.scale.set(2, .5, 1); s.renderOrder = 20; return s;
 }
 
 export function humanoide(escena, o = {}) {
