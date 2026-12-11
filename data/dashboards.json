@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04",
+ "generado": "2026-12-11",
  "desde": "2026-07-27",
  "total": 645,
  "personas": [
@@ -11,7 +11,7 @@
    "preguntas": 141,
    "exclamaciones": 12,
    "largos": 20,
-   "dias_sin_hablar": 20.5,
+   "dias_sin_hablar": 27.5,
    "mayor_silencio_dias": 7.7
   },
   {
@@ -22,7 +22,7 @@
    "preguntas": 67,
    "exclamaciones": 13,
    "largos": 1,
-   "dias_sin_hablar": 21.5,
+   "dias_sin_hablar": 28.5,
    "mayor_silencio_dias": 14.0
   },
   {
@@ -33,7 +33,7 @@
    "preguntas": 3,
    "exclamaciones": 9,
    "largos": 0,
-   "dias_sin_hablar": 21.0,
+   "dias_sin_hablar": 28.0,
    "mayor_silencio_dias": 8.3
   }
  ],

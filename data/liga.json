@@ -44,7 +44,7 @@
     {
       "rival": "RCD Espanyol de Barcelona",
       "fecha": "2026-12-04",
-      "resultado": "",
+      "resultado": "Alavés 2-2 RCD Espanyol de Barcelona",
       "pronosticos": [
         {
           "jugador": "hrk",
@@ -59,6 +59,12 @@
           "texto": "Alavés 1-1 RCD Espanyol de Barcelona"
         }
       ]
+    },
+    {
+      "rival": "Girona FC",
+      "fecha": "2026-12-16",
+      "resultado": "",
+      "pronosticos": []
     }
   ],
   "ranking": [
@@ -74,7 +80,7 @@
     },
     {
       "jugador": "koi",
-      "puntos": 0,
+      "puntos": 1,
       "exactos": 0
     }
   ],

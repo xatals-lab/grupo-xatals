@@ -1048,6 +1048,30 @@
       "zona": 38,
       "vds": true,
       "semana": "2026-W51",
+      "nuevo": false
+    },
+    {
+      "id": "poner-nervioso-phediox-aguanta-w50",
+      "plantilla": "aguanta",
+      "titulo": "Aguanta la derrota de PheDiox",
+      "emoji": "🎮",
+      "resumen": "Mantén pulsado para alargar el grito mientras PheDiox pierde al PC Fútbol; su vecino escucha cada segundo.",
+      "intro": "Mantén pulsado y estira el grito durante cinco rondas sin soltar antes de tiempo. Cada derrota de PheDiox pone a prueba el tabique y tus dedos.",
+      "dificultad": 3,
+      "palabra": "Dios",
+      "rondas": 5,
+      "msg_ok": [
+        "¡Aguantaste las cinco rondas! PheDiox ya ha cambiado de afición y el Bogus puede dormir.",
+        "Ederra, qué pulmón: el HRK habría pedido una pausa para el desayuno.",
+        "Has resistido más que el mando de PheDiox en una final perdida."
+      ],
+      "msg_ko": [
+        "Te quedaste sin aire antes que PheDiox sin excusas: el Bogus golpea la pared.",
+        "Cinco rondas y ya estás en servicios mínimos, Koi estaría orgulloso.",
+        "Has durado menos que una partida de PC Fútbol sin que PheDiox se ponga nervioso."
+      ],
+      "vds": true,
+      "semana": "2026-W52",
       "nuevo": true
     }
   ]
