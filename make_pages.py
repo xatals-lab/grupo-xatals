@@ -30,7 +30,7 @@ PAGES = {
 <a href="paneles.html"><span class="ic">📊</span>Paneles</a><a href="laboratorio.html"><span class="ic">🧪</span>Laboratorio</a><a href="claustro.html"><span class="ic">🎓</span>Claustro</a>
 <a href="chistes.html"><span class="ic">😂</span>Chistes</a><a href="semana.html"><span class="ic">📰</span>Esta semana</a><a href="recursos.html"><span class="ic">🔗</span>Recursos</a></nav>
 <div class="bloque trailer"><h2>🎬 El tráiler (con sonido, cabrones)</h2><video controls playsinline preload="none" poster="video/trailer.jpg" src="video/trailer.mp4?v=3" style="width:100%;border-radius:14px;border:3px solid #ff2e93;background:#000"></video></div>
-<div class="bloque trailer"><h2>🤘 La promo (metal, voz de Dug y cero vergüenza)</h2><video controls playsinline preload="none" poster="video/promo.jpg" src="video/promo.mp4?v=1" style="width:100%;max-width:420px;display:block;margin:auto;border-radius:14px;border:3px solid #ffe500;background:#000"></video></div>
+<div class="bloque trailer"><h2>🤘 La promo (metal, voz de Dug y cero vergüenza)</h2><video controls playsinline preload="none" poster="video/promo.jpg" src="video/promo.mp4?v=2" style="width:100%;max-width:420px;display:block;margin:auto;border-radius:14px;border:3px solid #ffe500;background:#000"></video></div>
 <div id="vds"></div>
 <div class="panel" id="retos"></div>
 <div id="hoy"></div>
