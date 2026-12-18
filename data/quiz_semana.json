@@ -1,67 +1,49 @@
 {
+  "semana": "2026-W51",
+  "titulo": "El 3-0 y la porra en otra dimensión",
   "preguntas": [
     {
       "correcta": 0,
       "opciones": [
-        "Un parecido con Troko",
-        "Una receta de marmitako",
-        "El once del Alavés",
-        "Un billete para Bilbao"
+        "Alavés 3-0 Girona",
+        "Alavés 0-3 Girona",
+        "Alavés 2-1 Girona",
+        "Alavés 1-1 Girona"
       ],
-      "pregunta": "¿Qué encontró DUG en unos imanes de palabras maoríes?"
-    },
-    {
-      "correcta": 0,
-      "opciones": [
-        "Toko Bar, en la Pinto",
-        "Bar del Gorbea",
-        "Un bar de Mendizorroza",
-        "Ninguno"
-      ],
-      "pregunta": "¿Qué bar de Vitoria relacionó DUG con Troko?"
-    },
-    {
-      "correcta": 0,
-      "opciones": [
-        "Que era una coña",
-        "Que fue una apuesta oficial",
-        "Que la organizó Koi",
-        "Que ocurrió en el colegio"
-      ],
-      "pregunta": "¿Qué aclaró DUG sobre la subida en pelotas?"
-    },
-    {
-      "correcta": [
-        0,
-        1
-      ],
-      "opciones": [
-        "Trokoiz y Xuliai Koniz",
-        "Koi y Koniz",
-        "Maketo y Bacterio",
-        "Trokoi y Dalai Lama"
-      ],
-      "pregunta": "¿Qué apodos nuevos propuso DUG para Koi?"
-    },
-    {
-      "correcta": 2,
-      "opciones": [
-        "Koi",
-        "DUG",
-        "El HRK",
-        "Trokoiz"
-      ],
-      "pregunta": "¿Quién pidió la clasificación de insultos de la semana?"
+      "pregunta": "¿Cuál fue el resultado real del Alavés-Girona?"
     },
     {
       "correcta": 1,
       "opciones": [
-        "2-0",
-        "1-1",
-        "4-0",
-        "5-1"
+        "Girona 0-0 Alavés",
+        "Girona 1-3 Alavés",
+        "Girona 2-0 Alavés",
+        "Girona 0-2 Alavés"
       ],
-      "pregunta": "¿Qué resultado pronosticó Koi ante el Espanyol?"
+      "pregunta": "¿Qué marcador pronosticó DUG?"
+    },
+    {
+      "correcta": [
+        0,
+        2
+      ],
+      "opciones": [
+        "Koi",
+        "DUG",
+        "El HRK",
+        "El Bacterio"
+      ],
+      "pregunta": "¿Quiénes pronosticaron el Alavés-Girona?"
+    },
+    {
+      "correcta": 1,
+      "opciones": [
+        "Que no iría a Sevilla",
+        "Que quería llegar a la final y tomarse unas birras",
+        "Que ya tenía entradas",
+        "Que el Alavés jugaba la final"
+      ],
+      "pregunta": "¿Qué comentó el HRK sobre la final?"
     },
     {
       "correcta": [
@@ -69,24 +51,42 @@
         1
       ],
       "opciones": [
-        "DUG y el HRK",
-        "Koi y DUG",
-        "Koi y el HRK",
-        "Solo DUG"
+        "DUG preguntó quién compraba el décimo",
+        "El HRK dijo que podía comprarlo al ir por otros décimos",
+        "Koi ya había ganado la lotería",
+        "Nadie habló del décimo"
       ],
-      "pregunta": "¿Qué dos personas pusieron porra para el Alavés-Espanyol?"
+      "pregunta": "¿Qué dos cosas pasaron con el décimo de Lotería Xatals?"
     },
     {
       "correcta": 3,
       "opciones": [
-        "18:00",
-        "19:30",
-        "20:00",
-        "21:00"
+        "0-2 y 0-0",
+        "0-0 y 0-2",
+        "1-3 y 0-0",
+        "0-0 y 1-3"
       ],
-      "pregunta": "¿A qué hora juega hoy el Alavés según el calendario de la liga?"
+      "pregunta": "¿Qué resultados pronosticaron Koi y el HRK, respectivamente?"
+    },
+    {
+      "correcta": 2,
+      "opciones": [
+        "Elche",
+        "Girona",
+        "Alavés",
+        "Dépor"
+      ],
+      "pregunta": "¿Qué equipo ganó 3-0?"
+    },
+    {
+      "correcta": 3,
+      "opciones": [
+        "DUG",
+        "Koi",
+        "Nadie",
+        "El HRK"
+      ],
+      "pregunta": "¿Quién se ofreció a comprar el décimo?"
     }
-  ],
-  "semana": "2026-W49",
-  "titulo": "Trokoiz, el Toko y la porra del Espanyol"
+  ]
 }
