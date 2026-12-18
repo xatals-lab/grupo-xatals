@@ -238,5 +238,25 @@
       "koi",
       "buxai"
     ]
+  },
+  {
+    "autor": "hrk",
+    "frase": "El HRK puso 0-2 y el Alavés ganó 3-0.",
+    "opciones": [
+      "hrk",
+      "dug",
+      "koi",
+      "tejedor"
+    ]
+  },
+  {
+    "autor": "hrk",
+    "frase": "El décimo de Lotería Xatals lo pillo yo hoy.",
+    "opciones": [
+      "hrk",
+      "dug",
+      "koi",
+      "buxai"
+    ]
   }
 ]

@@ -1,59 +1,59 @@
 {
-  "fecha": "2026-12-04T21:00:00+01:00",
+  "fecha": "2026-12-20T18:30+01:00",
   "fichas_iniciales": 100,
-  "jornada": "Alavés-Espanyol, 4 de diciembre de 2026",
+  "jornada": 17,
   "mercados": [
     {
-      "cuota": 2.1,
+      "cuota": 3.0,
       "grupo": "1x2",
-      "id": "1",
-      "prob": 0.45,
-      "texto": "Gana el Alavés"
+      "id": "resultado-1x2",
+      "prob": 0.33,
+      "texto": "Resultado final: Alavés"
     },
     {
-      "cuota": 3.2,
+      "cuota": 3.4,
       "grupo": "1x2",
-      "id": "x",
-      "prob": 0.3,
-      "texto": "Empate"
+      "id": "resultado-empate",
+      "prob": 0.29,
+      "texto": "Resultado final: empate"
     },
     {
-      "cuota": 4.2,
+      "cuota": 3.6,
       "grupo": "1x2",
-      "id": "2",
+      "id": "resultado-elche",
+      "prob": 0.38,
+      "texto": "Resultado final: Elche"
+    },
+    {
+      "cuota": 4.0,
+      "id": "celedon-baja",
       "prob": 0.25,
-      "texto": "Gana el Espanyol"
+      "texto": "Celedón aparece en la grada con chubasquero"
     },
     {
-      "cuota": 18,
-      "id": "gol-minuto-1",
+      "cuota": 15.0,
+      "id": "hrk-sonrie",
       "prob": 0.05,
-      "texto": "El Alavés marca antes del minuto 2"
+      "texto": "El HRK sonríe antes del pitido final"
     },
     {
-      "cuota": 6,
-      "id": "koi-aparece",
-      "prob": 0.2,
-      "texto": "Koi llega a tiempo para el saque inicial"
+      "cuota": 7.0,
+      "id": "koi-en-mendi",
+      "prob": 0.14,
+      "texto": "Koi aparece en Mendizorroza antes del minuto 30"
     },
     {
-      "cuota": 40,
-      "id": "celedon",
-      "prob": 0.01,
-      "texto": "Celedón hace aparición sorpresa en Mendizorroza"
+      "cuota": 1.5,
+      "id": "lluvia-mendi",
+      "prob": 0.75,
+      "texto": "Alguien menciona la lluvia antes del descanso"
     },
     {
-      "cuota": 8,
-      "id": "toko",
-      "prob": 0.12,
-      "texto": "DUG encuentra otro Toko antes del descanso"
-    },
-    {
-      "cuota": 3,
-      "id": "hrk-reclama",
-      "prob": 0.4,
-      "texto": "El HRK reclama al árbitro antes del minuto 10"
+      "cuota": 1.7,
+      "id": "glorioso-gol",
+      "prob": 0.62,
+      "texto": "El Alavés marca al menos un gol"
     }
   ],
-  "partido": "Deportivo Alavés vs RCD Espanyol"
+  "partido": "Deportivo Alavés vs Elche CF"
 }

@@ -1072,6 +1072,72 @@
       ],
       "vds": true,
       "semana": "2026-W52",
+      "nuevo": false
+    },
+    {
+      "buenos": [
+        {
+          "e": "🎟️"
+        },
+        {
+          "e": "🍀"
+        }
+      ],
+      "dificultad": 2,
+      "duracion": 30,
+      "emoji": "🎟️",
+      "id": "decimo-loteria-rebota",
+      "intro": "Toca los décimos que aparecen antes de que desaparezcan y evita los papeles arrugados: el HRK ya va de camino a comprarlos.",
+      "malos": [
+        {
+          "e": "🧾"
+        },
+        {
+          "e": "🗑️"
+        }
+      ],
+      "msg_ko": [
+        "Has pulsado el papel equivocado: el HRK ya te ha puesto a hacer la compra.",
+        "Ni un décimo has cazado; te toca financiar la ilusión del resto.",
+        "Se te escapó la suerte, como Koi cuando hay que pronosticar."
+      ],
+      "msg_ok": [
+        "¡Décimo cazado! Ahora falta que toque y que el HRK lo admita.",
+        "Has pillado más boletos que excusas pone Koi para no ir al Mendi.",
+        "Aupa, la suerte te ha visto y ha cruzado de acera."
+      ],
+      "plantilla": "pulsa",
+      "resumen": "Pulsa los décimos buenos y esquiva los boletos que vuelan por la cuadrilla.",
+      "titulo": "Atrapa el décimo antes que el HRK",
+      "nuevo": false
+    },
+    {
+      "dificultad": 3,
+      "duracion": 30,
+      "emoji": "🎶",
+      "id": "porra-desafinada-ritmo",
+      "intro": "Pulsa las notas que caen por los cuatro carriles al ritmo de los goles; evita los ceros de las porras, que ya bastante daño hicieron.",
+      "msg_ko": [
+        "Has perdido el ritmo y la porra: el Bacterio te pone un cero con una sonrisa de funcionario.",
+        "Ni una nota a tiempo; el HRK ya ha pedido el desayuno para superar el disgusto.",
+        "Te has comido tantos ceros que Koi te ha nombrado suplente de su pronóstico."
+      ],
+      "msg_ok": [
+        "¡Ederra! Has seguido el ritmo mejor que el HRK una conversación de dos frases.",
+        "Has cazado los goles; DUG quiere que revises también el marcador final.",
+        "Aupa, ni un cero: hoy has acertado más que toda la cuadrilla junta."
+      ],
+      "notas": [
+        "⚽",
+        "🥁",
+        "🥅",
+        "🎵"
+      ],
+      "plantilla": "ritmo",
+      "resumen": "Pulsa las notas que caen en cuatro carriles y esquiva los ceros de las porras fallidas.",
+      "titulo": "Ritmo de goles: cero excusas",
+      "vds": true,
+      "semana": "2026-W53",
       "nuevo": true
     }
   ]

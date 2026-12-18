@@ -63,6 +63,25 @@
     {
       "rival": "Girona FC",
       "fecha": "2026-12-16",
+      "resultado": "Alavés 3-0 Girona FC",
+      "pronosticos": [
+        {
+          "jugador": "dug",
+          "texto": "Alavés 3-1 Girona FC"
+        },
+        {
+          "jugador": "koi",
+          "texto": "Alavés 0-0 Girona FC"
+        },
+        {
+          "jugador": "hrk",
+          "texto": "Alavés 2-0 Girona FC"
+        }
+      ]
+    },
+    {
+      "rival": "Elche CF",
+      "fecha": "2026-12-20",
       "resultado": "",
       "pronosticos": []
     }
@@ -70,12 +89,12 @@
   "ranking": [
     {
       "jugador": "dug",
-      "puntos": 2,
+      "puntos": 3,
       "exactos": 0
     },
     {
       "jugador": "hrk",
-      "puntos": 1,
+      "puntos": 2,
       "exactos": 0
     },
     {
@@ -85,8 +104,8 @@
     }
   ],
   "comentarios": {
-    "dug": "DUG pronostica un 5-1 al Espanyol: cinco goles en casa, porque el optimismo le sale más barato que el abono.",
-    "hrk": "El HRK firma un 4-0; si el Espanyol marca, exigirá hablar con el encargado del césped.",
-    "koi": "Koi sale de servicios mínimos con un 1-1; hasta en la porra ficha media jornada."
+    "dug": "DUG puso Girona 1-3 y acabó 3-0: acertó hasta el deporte, que era fútbol, y gracias.",
+    "hrk": "El HRK dijo 0-2; el Alavés ganó 3-0. Ni con desayuno de hotel le aparecían esos goles.",
+    "koi": "Koi clavó el 0-0 en goles visitantes, pero se olvidó de los tres del Glorioso: aprobado raspadillo por incomparecencia."
   }
 }
