@@ -1,59 +1,59 @@
 {
-  "fecha": "2026-12-20T18:30+01:00",
+  "fecha": "2027-01-04 21:00",
   "fichas_iniciales": 100,
-  "jornada": 17,
+  "jornada": "2026-W01",
   "mercados": [
     {
-      "cuota": 3.0,
+      "cuota": 2.55,
       "grupo": "1x2",
-      "id": "resultado-1x2",
-      "prob": 0.33,
-      "texto": "Resultado final: Alavés"
-    },
-    {
-      "cuota": 3.4,
-      "grupo": "1x2",
-      "id": "resultado-empate",
-      "prob": 0.29,
-      "texto": "Resultado final: empate"
-    },
-    {
-      "cuota": 3.6,
-      "grupo": "1x2",
-      "id": "resultado-elche",
+      "id": "resultado-1",
       "prob": 0.38,
-      "texto": "Resultado final: Elche"
+      "texto": "Gana Alavés"
     },
     {
-      "cuota": 4.0,
-      "id": "celedon-baja",
-      "prob": 0.25,
-      "texto": "Celedón aparece en la grada con chubasquero"
+      "cuota": 3.1,
+      "grupo": "1x2",
+      "id": "resultado-x",
+      "prob": 0.31,
+      "texto": "Empate"
     },
     {
-      "cuota": 15.0,
-      "id": "hrk-sonrie",
-      "prob": 0.05,
-      "texto": "El HRK sonríe antes del pitido final"
+      "cuota": 3.25,
+      "grupo": "1x2",
+      "id": "resultado-2",
+      "prob": 0.31,
+      "texto": "Gana Real Betis"
     },
     {
-      "cuota": 7.0,
-      "id": "koi-en-mendi",
-      "prob": 0.14,
-      "texto": "Koi aparece en Mendizorroza antes del minuto 30"
+      "cuota": 2.2,
+      "id": "remate-paraguas",
+      "prob": 0.45,
+      "texto": "El HRK lleva paraguas por si el partido acaba en chaparrón de ocasiones"
     },
     {
-      "cuota": 1.5,
-      "id": "lluvia-mendi",
-      "prob": 0.75,
-      "texto": "Alguien menciona la lluvia antes del descanso"
+      "cuota": 4.5,
+      "id": "koi-grada",
+      "prob": 0.18,
+      "texto": "Koi anuncia que va y aparece en servicios mínimos"
     },
     {
-      "cuota": 1.7,
-      "id": "glorioso-gol",
+      "cuota": 12,
+      "id": "celenton",
+      "prob": 0.04,
+      "texto": "El céntimo perdido reaparece en Mendizorroza"
+    },
+    {
+      "cuota": 1.8,
+      "id": "hrk-premio",
       "prob": 0.62,
+      "texto": "El HRK llama basura al resultado antes del pitido final"
+    },
+    {
+      "cuota": 1.65,
+      "id": "alaves-gol",
+      "prob": 0.67,
       "texto": "El Alavés marca al menos un gol"
     }
   ],
-  "partido": "Deportivo Alavés vs Elche CF"
+  "partido": "Alavés–Real Betis"
 }

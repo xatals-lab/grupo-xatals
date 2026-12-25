@@ -1,49 +1,54 @@
 {
-  "semana": "2026-W51",
-  "titulo": "El 3-0 y la porra en otra dimensión",
   "preguntas": [
     {
       "correcta": 0,
       "opciones": [
-        "Alavés 3-0 Girona",
-        "Alavés 0-3 Girona",
-        "Alavés 2-1 Girona",
-        "Alavés 1-1 Girona"
+        "94100",
+        "94110",
+        "94010",
+        "91400"
       ],
-      "pregunta": "¿Cuál fue el resultado real del Alavés-Girona?"
+      "pregunta": "¿Qué número tenía el décimo Xatals de Navidad?"
     },
     {
-      "correcta": 1,
-      "opciones": [
-        "Girona 0-0 Alavés",
-        "Girona 1-3 Alavés",
-        "Girona 2-0 Alavés",
-        "Girona 0-2 Alavés"
-      ],
-      "pregunta": "¿Qué marcador pronosticó DUG?"
-    },
-    {
-      "correcta": [
-        0,
-        2
-      ],
+      "correcta": 2,
       "opciones": [
         "Koi",
         "DUG",
         "El HRK",
-        "El Bacterio"
+        "Hermek"
       ],
-      "pregunta": "¿Quiénes pronosticaron el Alavés-Girona?"
+      "pregunta": "¿Quién compró el décimo compartido?"
     },
     {
       "correcta": 1,
       "opciones": [
-        "Que no iría a Sevilla",
-        "Que quería llegar a la final y tomarse unas birras",
-        "Que ya tenía entradas",
-        "Que el Alavés jugaba la final"
+        "Faltaba un euro",
+        "Se pagaba un céntimo de menos",
+        "Sobró una moneda de dos euros",
+        "Se pagaba en pesetas"
       ],
-      "pregunta": "¿Qué comentó el HRK sobre la final?"
+      "pregunta": "¿Qué descubrió DUG sobre los pagos de años anteriores?"
+    },
+    {
+      "correcta": 2,
+      "opciones": [
+        "Tres pagos de 6,66",
+        "Uno de 6,65 y dos de 6,68",
+        "Dos pagos de 6,67 y uno de 6,66",
+        "Un pago de 20 euros"
+      ],
+      "pregunta": "¿Qué reparto propuso DUG para el año que viene?"
+    },
+    {
+      "correcta": 0,
+      "opciones": [
+        "«Vaya basura de premio»",
+        "«Nos ha cambiado la vida»",
+        "«Lo guardamos para el derbi»",
+        "«Que lo cobre Koi»"
+      ],
+      "pregunta": "¿Qué dijo el HRK del premio?"
     },
     {
       "correcta": [
@@ -51,42 +56,38 @@
         1
       ],
       "opciones": [
-        "DUG preguntó quién compraba el décimo",
-        "El HRK dijo que podía comprarlo al ir por otros décimos",
-        "Koi ya había ganado la lotería",
-        "Nadie habló del décimo"
+        "El décimo era el 94100",
+        "DUG propuso el reparto 6,67 / 6,67 / 6,66",
+        "El premio fue un viaje",
+        "Koi compró el billete"
       ],
-      "pregunta": "¿Qué dos cosas pasaron con el décimo de Lotería Xatals?"
-    },
-    {
-      "correcta": 3,
-      "opciones": [
-        "0-2 y 0-0",
-        "0-0 y 0-2",
-        "1-3 y 0-0",
-        "0-0 y 1-3"
-      ],
-      "pregunta": "¿Qué resultados pronosticaron Koi y el HRK, respectivamente?"
+      "pregunta": "¿Qué hechos de esta semana están confirmados?"
     },
     {
       "correcta": 2,
       "opciones": [
-        "Elche",
-        "Girona",
-        "Alavés",
-        "Dépor"
+        "20 de diciembre",
+        "21 de diciembre",
+        "22 de diciembre",
+        "24 de diciembre"
       ],
-      "pregunta": "¿Qué equipo ganó 3-0?"
+      "pregunta": "¿En qué fecha DUG compartió la foto del billete?"
     },
     {
-      "correcta": 3,
-      "opciones": [
-        "DUG",
-        "Koi",
-        "Nadie",
-        "El HRK"
+      "correcta": [
+        0,
+        1,
+        2
       ],
-      "pregunta": "¿Quién se ofreció a comprar el décimo?"
+      "opciones": [
+        "El HRK dijo «basura de premio»",
+        "Hermek recordó el céntimo pendiente",
+        "El billete era el 94100",
+        "Las tres anteriores"
+      ],
+      "pregunta": "¿Qué datos aparecen en los mensajes sobre la lotería?"
     }
-  ]
+  ],
+  "semana": "2026-W52",
+  "titulo": "El céntimo, el décimo y la cuadrilla"
 }

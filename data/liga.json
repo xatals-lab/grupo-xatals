@@ -1,21 +1,6 @@
 {
   "partidos": [
     {
-      "rival": "RC Deportivo",
-      "fecha": "2026-11-21",
-      "resultado": "Alavés 3-1 RC Deportivo",
-      "pronosticos": [
-        {
-          "jugador": "dug",
-          "texto": "Alavés 2-0 RC Deportivo"
-        },
-        {
-          "jugador": "hrk",
-          "texto": "Alavés 2-0 RC Deportivo"
-        }
-      ]
-    },
-    {
       "rival": "Real Madrid",
       "fecha": "2026-11-28",
       "resultado": "Alavés 2-1 Real Madrid",
@@ -82,24 +67,43 @@
     {
       "rival": "Elche CF",
       "fecha": "2026-12-20",
+      "resultado": "Alavés 2-0 Elche CF",
+      "pronosticos": [
+        {
+          "jugador": "dug",
+          "texto": "Alavés 4-2 Elche CF"
+        },
+        {
+          "jugador": "koi",
+          "texto": "Alavés 1-0 Elche CF"
+        },
+        {
+          "jugador": "hrk",
+          "texto": "Alavés 2-0 Elche CF"
+        }
+      ]
+    },
+    {
+      "rival": "Real Betis",
+      "fecha": "2027-01-04",
       "resultado": "",
       "pronosticos": []
     }
   ],
   "ranking": [
     {
-      "jugador": "dug",
-      "puntos": 3,
-      "exactos": 0
+      "jugador": "hrk",
+      "puntos": 5,
+      "exactos": 1
     },
     {
-      "jugador": "hrk",
-      "puntos": 2,
+      "jugador": "dug",
+      "puntos": 4,
       "exactos": 0
     },
     {
       "jugador": "koi",
-      "puntos": 1,
+      "puntos": 2,
       "exactos": 0
     }
   ],

@@ -258,5 +258,25 @@
       "koi",
       "buxai"
     ]
+  },
+  {
+    "autor": "dug",
+    "frase": "El año que viene deberíamos de hacer dos que paguen 6,67, y uno que pague 6,66",
+    "opciones": [
+      "dug",
+      "hrk",
+      "koi",
+      "tejedor"
+    ]
+  },
+  {
+    "autor": "hrk",
+    "frase": "Vaya basura de premio, Hermek",
+    "opciones": [
+      "dug",
+      "hrk",
+      "koi",
+      "bacterio"
+    ]
   }
 ]
