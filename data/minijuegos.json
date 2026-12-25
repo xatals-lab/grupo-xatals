@@ -1138,6 +1138,29 @@
       "titulo": "Ritmo de goles: cero excusas",
       "vds": true,
       "semana": "2026-W53",
+      "nuevo": false
+    },
+    {
+      "dificultad": 2,
+      "emoji": "🎟️",
+      "id": "decimo-reloj-w52",
+      "intro": "Detén la aguja en la zona verde para atrapar el décimo antes de que el HRK lo llame basura. Si te pasas, el premio se esfuma.",
+      "plantilla": "timing",
+      "resumen": "Frena la aguja en la zona verde y salva el décimo del HRK.",
+      "rondas": 5,
+      "zona": 36,
+      "consigna": "Para la aguja cuando cruce la zona verde: ni antes ni cuando ya se haya jubilado.",
+      "msg_ko": [
+        "Te has pasado; el premio ya está en manos del HRK.",
+        "Has parado en rojo. La hucha te ha denunciado por torpe.",
+        "Ni premio ni precisión: la calculadora se ha apagado sola."
+      ],
+      "msg_ok": [
+        "¡A tiempo! El HRK aún no ha podido llamarlo basura.",
+        "Ederra, décimo cazado antes de que se escapara.",
+        "Has clavado la zona verde; el céntimo vuelve a casa."
+      ],
+      "titulo": "El bombo no espera",
       "nuevo": true
     }
   ]
